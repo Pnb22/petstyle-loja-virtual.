@@ -1,11 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet&Style | Estilo para seu melhor amigo</title>
+
+  <!-- Tailwind CSS-->
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-pink-600">Pet&Style</h1>
+
+      <nav class="hidden md:flex gap-6">
+        <a href="#produtos" class="hover:text-pink-600">Produtos</a>
+        <a href="#depoimentos" class="hover:text-pink-600">Depoimentos</a>
+        <a href="#contato" class="hover:text-pink-600">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="bg-pink-100">
+    <div class="max-w-7xl mx-auto px-4 py-16 flex flex-col md:flex-row items-center gap-10">
+      
+      <div class="md:w-1/2 text-center md:text-left">
+        <h2 class="text-4xl font-bold mb-4">
+          Estilo, conforto e carinho para seu pet
+        </h2>
+        <p class="mb-6 text-gray-700">
+          Produtos modernos e confortáveis para deixar seu melhor amigo ainda mais estiloso.
+        </p>
+        <a href="#produtos" class="bg-pink-600 text-white px-6 py-3 rounded hover:bg-pink-700 transition">
+          Ver Produtos
+        </a>
+      </div>
+
+      <div class="md:w-1/2">
+        <img 
+          src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b" 
+          alt="Cachorro estiloso"
+          class="rounded-lg shadow-lg"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="produtos" class="max-w-7xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">Nossos Produtos</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Card 1 -->
+      <div class="bg-white rounded-lg shadow p-4 text-center">
+        <img src="https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=819&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 819w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=1119&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1119w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=1419&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1419w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=1638&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1638w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=1719&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1719w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=2019&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2019w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=2238&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2238w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=2319&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2319w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=2619&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2619w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=2838&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2838w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=2919&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2919w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=3219&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3219w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=3438&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3438w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=3519&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3519w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=3819&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3819w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=4038&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4038w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=4119&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4119w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=4419&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4419w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=4638&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4638w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=4719&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4719w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=5019&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 5019w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=5238&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 5238w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=5319&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 5319w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=5619&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 5619w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=5838&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 5838w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=5919&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 5919w, https://plus.unsplash.com/premium_photo-1708724049042-b63eb35f16dd?q=80&w=5938&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 5938w" alt="Caminha pet" class="rounded mb-4">
+        <h3 class="font-semibold text-lg">Caminha Luxo</h3>
+        <p class="text-sm text-gray-600 mb-2">Conforto e elegância para o descanso do seu pet.</p>
+        <span class="font-bold text-pink-600">R$ 199,90</span>
+            <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg font-semibold 
+               hover:bg-pink-700 transition duration-300">
+                Comprar
+            </button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-lg shadow p-4 text-center">
+        <img src="https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=415&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 415w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 715w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=830&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 830w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=1015&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1015w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1315w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=1430&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1430w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=1615&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1615w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=1915&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1915w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=2030&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2030w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=2215&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2215w, https://images.unsplash.com/photo-1529016011223-8ee9873aef1d?q=80&w=2250&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2250w" alt="Brinquedo pet" class="rounded mb-4">
+        <h3 class="font-semibold text-lg">Brinquedo Interativo</h3>
+        <p class="text-sm text-gray-600 mb-2">Diversão garantida para o seu pet.</p>
+        <span class="font-bold text-pink-600">R$ 59,90</span>
+        <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg font-semibold 
+               hover:bg-pink-700 transition duration-300">
+                Comprar
+            </button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-lg shadow p-4 text-center">
+        <img src="https://images.unsplash.com/photo-1546687813-3fcc1c363a07?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Coleira pet" class="rounded mb-4">
+        <h3 class="font-semibold text-lg">Coleira Fashion</h3>
+        <p class="text-sm text-gray-600 mb-2">Estilo e segurança em um só produto.</p>
+        <span class="font-bold text-pink-600">R$ 79,90</span>
+        <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg font-semibold 
+               hover:bg-pink-700 transition duration-300">
+                Comprar
+            </button>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-lg shadow p-4 text-center">
+        <img src="https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=415&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 415w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 715w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=830&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 830w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=1015&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1015w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1315w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=1430&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1430w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=1615&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1615w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=1915&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1915w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=2030&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2030w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=2215&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2215w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=2515&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2515w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=2630&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2630w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=2815&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 2815w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=3115&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3115w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=3230&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3230w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=3415&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3415w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=3715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3715w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=3830&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 3830w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=4015&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4015w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=4315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4315w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=4430&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4430w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=4615&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4615w, https://images.unsplash.com/photo-1715033686571-430d6a20bc28?q=80&w=4851&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 4851w" alt="Roupinha pet" class="rounded mb-4">
+        <h3 class="font-semibold text-lg">Roupinha Moderna</h3>
+        <p class="text-sm text-gray-600 mb-2">Para pets que amam se vestir bem.</p>
+        <span class="font-bold text-pink-600">R$ 99,90</span>
+        <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg font-semibold 
+               hover:bg-pink-700 transition duration-300">
+                Comprar
+            </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="bg-gray-100 py-16">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-10">O que nossos clientes dizem</h2>
+
+      <div class="flex flex-col md:flex-row gap-8">
+        <div class="bg-white p-6 rounded shadow">
+          <p>"Meu cachorro amou a caminha! Qualidade incrível."</p>
+          <span class="block mt-4 font-semibold">— Ana Paula</span>
+        </div>
+
+        <div class="bg-white p-6 rounded shadow">
+          <p>"Produtos lindos e entrega rápida. Recomendo muito!"</p>
+          <span class="block mt-4 font-semibold">— Carlos Mendes</span>
+        </div>
+
+        <div class="bg-white p-6 rounded shadow">
+          <p>"Finalmente uma loja pet com estilo de verdade."</p>
+          <span class="block mt-4 font-semibold">— Juliana Rocha</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="max-w-5xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">Entre em Contato</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      
+      <div>
+        <p class="mb-4"><strong>Email:</strong> contato@petstyle.com</p>
+        <p class="mb-4"><strong>Telefone:</strong> (11) 99999-9999</p>
+      </div>
+
+      <form class="bg-white p-6 rounded shadow flex flex-col gap-4">
+        <input type="text" placeholder="Seu nome" class="border p-2 rounded">
+        <input type="email" placeholder="Seu e-mail" class="border p-2 rounded">
+        <textarea placeholder="Sua mensagem" class="border p-2 rounded"></textarea>
+        <button class="bg-pink-600 text-white py-2 rounded hover:bg-pink-700 transition">
+          Enviar
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 text-white text-center py-4">
+    <p>© 2025 Pet&Style. Todos os direitos reservados.</p>
+  </footer>
+
 </body>
 </html>
